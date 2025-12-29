@@ -1,0 +1,17 @@
+numpy
+pandas
+librosa
+soundfile
+noisereduce
+scikit-learn
+xgboost
+opensmile
+shap
+matplotlib
+streamlit
+flask
+joblib
+python-dotenv
+azure-ai-ml
+azure-identity
+openai
